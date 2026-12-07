@@ -2472,6 +2472,7 @@ function cardHTML(p) {
 
 /* модель товара: явное поле model из данных, иначе — название без последнего слова */
 function modelKey(p) {
+  if (p.model_group) return String(p.model_group).toLowerCase();
   if (p.model) return String(p.model).toLowerCase();
   const n = (p.name_en || p.name_ru || '').trim();
   return n.replace(/\s+\S+$/, '').toLowerCase();
@@ -3177,7 +3178,7 @@ function chatMsgHTML(m) {
   let h = '<div class="msg bot rich">' + fmtBot(m.text) + '</div>';
   if (m.models && m.models.length) {
     h += '<div class="chat-cards">' + m.models.map(p => {
-      const cnt = PRODUCTS.filter(x => x.model === p.model).length;
+      const cnt = PRODUCTS.filter(x => modelKey(x) === modelKey(p)).length;
       const img = p.image ? '<img src="' + esc(p.image) + '" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'">' : '<span class="cc-ph"></span>';
       return '<button class="chat-card" data-id="' + esc(p.id) + '">' + img +
         '<div class="cc-name">' + esc(p.model) + '</div>' +
@@ -3283,8 +3284,8 @@ function faqAnswer(q) {
     if (s.includes(key) || (tok.length >= 4 && s.includes(tok))) { model = m; break; }
   }
   if (model) {
-    const vs = PRODUCTS.filter(p => p.model === model);
-    const p0 = vs[0];
+    const p0 = PRODUCTS.find(p => p.model === model);
+    const vs = PRODUCTS.filter(p => modelKey(p) === modelKey(p0));
     return 'ПИДЖАК ' + model + ' — ' + vs.length + ' ' + plural(vs.length, 'цвет', 'цвета', 'цветов') +
       '.\nСостав: ' + (p0.comp_ru || '—') +
       '.\nРазмеры: ' + (p0.sizes || '—') +
