@@ -20,7 +20,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#1e1e16"
   },
   {
     "id": "PR-2017",
@@ -43,7 +44,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#252638"
   },
   {
     "id": "PR-2016",
@@ -89,7 +91,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#4c4a4f"
   },
   {
     "id": "PR-2015",
@@ -112,7 +115,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#3e2a34"
   },
   {
     "id": "PR-2014",
@@ -135,7 +139,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#242c28"
   },
   {
     "id": "PR-2012",
@@ -158,7 +163,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#402d26"
   },
   {
     "id": "PR-2011",
@@ -181,7 +187,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#572a22"
   },
   {
     "id": "PR-2010",
@@ -204,7 +211,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#8f3824"
   },
   {
     "id": "PR-2009",
@@ -227,7 +235,8 @@
     "model": "SONILI",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#5f361a"
   },
   {
     "id": "PR-2019",
@@ -250,7 +259,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#1f2022"
   },
   {
     "id": "PR-2020",
@@ -296,7 +306,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#325186"
   },
   {
     "id": "PR-2022",
@@ -319,7 +330,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#454f55"
   },
   {
     "id": "PR-2023",
@@ -342,7 +354,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#254472"
   },
   {
     "id": "PR-2024",
@@ -365,7 +378,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#64606e"
   },
   {
     "id": "PR-2025",
@@ -388,7 +402,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#7b726a"
   },
   {
     "id": "PR-2026",
@@ -411,7 +426,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#5f4b4a"
   },
   {
     "id": "PR-2027",
@@ -434,7 +450,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#cf4e37"
   },
   {
     "id": "PR-2028",
@@ -457,7 +474,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#6f8ab9"
   },
   {
     "id": "PR-2029",
@@ -480,7 +498,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#ccc1c0"
   },
   {
     "id": "PR-2030",
@@ -503,7 +522,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#b89f89"
   },
   {
     "id": "PR-2031",
@@ -526,7 +546,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#ddd3c2"
   },
   {
     "id": "PR-2032",
@@ -549,7 +570,8 @@
     "model": "LINEN",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#dee0ec"
   },
   {
     "id": "PR-3001",
@@ -574,7 +596,8 @@
     "display_title_en": "Drawstring trousers",
     "display_subtitle_ru": "1 м93v",
     "display_subtitle_en": "1 m93v",
-    "image_original": "images/a258033c13c44a8aa86a0a870a46a95e_bananalab-pro_4K.jpg"
+    "image_original": "images/a258033c13c44a8aa86a0a870a46a95e_bananalab-pro_4K.jpg",
+    "swatch_hex": "#222022"
   },
   {
     "id": "PR-3003",
@@ -599,7 +622,8 @@
     "display_title_en": "Drawstring trousers",
     "display_subtitle_ru": "5 м93v",
     "display_subtitle_en": "5 m93v",
-    "image_original": "images/b8049ab18232461d903aeff12268be94_bananalab-pro_4K.jpg"
+    "image_original": "images/b8049ab18232461d903aeff12268be94_bananalab-pro_4K.jpg",
+    "swatch_hex": "#242236"
   },
   {
     "id": "PR-3002",
@@ -624,7 +648,8 @@
     "display_title_en": "Wide-leg trousers with inverted pleats",
     "display_subtitle_ru": "1005 м107",
     "display_subtitle_en": "1005 m107",
-    "image_original": "images/a8f5fc40a7c04e7cad5900e2bc7d80d6_bananalab-pro_4K.jpg"
+    "image_original": "images/a8f5fc40a7c04e7cad5900e2bc7d80d6_bananalab-pro_4K.jpg",
+    "swatch_hex": "#2e212e"
   },
   {
     "id": "PR-3004",
@@ -649,7 +674,8 @@
     "display_title_en": "Wide-leg trousers with inverted pleats",
     "display_subtitle_ru": "5001/3 м107",
     "display_subtitle_en": "5001/3 m107",
-    "image_original": "images/96bad4848a4243e19c291fbbde8b7a43_bananalab-pro_4K.jpg"
+    "image_original": "images/96bad4848a4243e19c291fbbde8b7a43_bananalab-pro_4K.jpg",
+    "swatch_hex": "#211e35"
   },
   {
     "id": "PR-3006",
@@ -674,7 +700,8 @@
     "display_title_en": "Wide-leg trousers with inverted pleats",
     "display_subtitle_ru": "7072/15 м107",
     "display_subtitle_en": "7072/15 m107",
-    "image_original": "images/9f341e313af74627ba8a21071a46d35d_bananalab-pro_4K.jpg"
+    "image_original": "images/9f341e313af74627ba8a21071a46d35d_bananalab-pro_4K.jpg",
+    "swatch_hex": "#975e58"
   },
   {
     "id": "PR-3007",
@@ -699,7 +726,8 @@
     "display_title_en": "Wide-leg trousers with inverted pleats",
     "display_subtitle_ru": "780 м107",
     "display_subtitle_en": "780 m107",
-    "image_original": "images/955034790e9543b6b5cef5af20e1f4c9_bananalab-pro_4K.jpg"
+    "image_original": "images/955034790e9543b6b5cef5af20e1f4c9_bananalab-pro_4K.jpg",
+    "swatch_hex": "#c9aea4"
   },
   {
     "id": "PR-3005",
@@ -748,7 +776,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#3a3b49"
   },
   {
     "id": "PR-4076",
@@ -771,7 +800,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#37373a"
   },
   {
     "id": "PR-4032",
@@ -794,7 +824,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#34353c"
   },
   {
     "id": "PR-4029",
@@ -817,7 +848,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#363538"
   },
   {
     "id": "PR-4071",
@@ -840,7 +872,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#968c8e"
   },
   {
     "id": "PR-4077",
@@ -863,7 +896,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#bdb2b1"
   },
   {
     "id": "PR-4034",
@@ -886,7 +920,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#a26146"
   },
   {
     "id": "PR-4045",
@@ -909,7 +944,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#54403d"
   },
   {
     "id": "PR-4074",
@@ -932,7 +968,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#948a8c"
   },
   {
     "id": "PR-4075",
@@ -955,7 +992,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#90929f"
   },
   {
     "id": "PR-4001",
@@ -978,7 +1016,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#52363c"
   },
   {
     "id": "PR-4002",
@@ -1001,7 +1040,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#2a2a2f"
   },
   {
     "id": "PR-4003",
@@ -1024,7 +1064,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#3e3f38"
   },
   {
     "id": "PR-4005",
@@ -1070,7 +1111,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#494046"
   },
   {
     "id": "PR-4025",
@@ -1093,7 +1135,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#2e3e42"
   },
   {
     "id": "PR-4028",
@@ -1116,7 +1159,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#2b3a5e"
   },
   {
     "id": "PR-4010",
@@ -1139,7 +1183,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#283450"
   },
   {
     "id": "PR-4011",
@@ -1162,7 +1207,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#2d3d56"
   },
   {
     "id": "PR-4012",
@@ -1185,7 +1231,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#303c4a"
   },
   {
     "id": "PR-4013",
@@ -1231,7 +1278,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#3e4656"
   },
   {
     "id": "PR-4018",
@@ -1254,7 +1302,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#4a4042"
   },
   {
     "id": "PR-4008",
@@ -1277,7 +1326,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#2b3349"
   },
   {
     "id": "PR-4019",
@@ -1300,7 +1350,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#283041"
   },
   {
     "id": "PR-4016",
@@ -1323,7 +1374,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#2e3240"
   },
   {
     "id": "PR-4009",
@@ -1346,7 +1398,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#35363b"
   },
   {
     "id": "PR-4015",
@@ -1369,7 +1422,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#2f2e30"
   },
   {
     "id": "PR-4024",
@@ -1415,7 +1469,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#213040"
   },
   {
     "id": "PR-4020",
@@ -1438,7 +1493,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#22293a"
   },
   {
     "id": "PR-4017",
@@ -1461,7 +1517,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#222222"
   },
   {
     "id": "PR-4067",
@@ -1487,7 +1544,8 @@
     "ros_en": "DROP 6",
     "image_original": "images/photo_15@27-10-2026_11-36-43.jpg",
     "image2": "images/optimized/photo_16@27-10-2026_11-36-43.jpg",
-    "image2_original": "images/photo_16@27-10-2026_11-36-43.jpg"
+    "image2_original": "images/photo_16@27-10-2026_11-36-43.jpg",
+    "swatch_hex": "#202134"
   },
   {
     "id": "PR-4026",
@@ -1513,7 +1571,8 @@
     "ros_en": "DROP 6",
     "image_original": "images/photo_21@27-10-2026_11-36-44.jpg",
     "image2": "images/optimized/photo_22@27-10-2026_11-36-44.jpg",
-    "image2_original": "images/photo_22@27-10-2026_11-36-44.jpg"
+    "image2_original": "images/photo_22@27-10-2026_11-36-44.jpg",
+    "swatch_hex": "#2d2221"
   },
   {
     "id": "PR-4022",
@@ -1539,7 +1598,8 @@
     "ros_en": "DROP 6",
     "image_original": "images/photo_19@27-10-2026_11-36-43.jpg",
     "image2": "images/optimized/photo_20@27-10-2026_11-36-43.jpg",
-    "image2_original": "images/photo_20@27-10-2026_11-36-43.jpg"
+    "image2_original": "images/photo_20@27-10-2026_11-36-43.jpg",
+    "swatch_hex": "#32343a"
   },
   {
     "id": "PR-4027",
@@ -1588,7 +1648,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#9a928b"
   },
   {
     "id": "PR-4049",
@@ -1611,7 +1672,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#66778e"
   },
   {
     "id": "PR-4036",
@@ -1657,7 +1719,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#8a8684"
   },
   {
     "id": "PR-4035",
@@ -1680,7 +1743,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#bea290"
   },
   {
     "id": "PR-4042",
@@ -1703,7 +1767,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#cabbb9"
   },
   {
     "id": "PR-4047",
@@ -1726,7 +1791,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#c9c3bf"
   },
   {
     "id": "PR-4050",
@@ -1750,7 +1816,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "hit": true
+    "hit": true,
+    "swatch_hex": "#38414e"
   },
   {
     "id": "PR-4051",
@@ -1777,7 +1844,8 @@
     "image2": "images/optimized/Palmiro_Rossi_MINAR-EKS_03_DROP6_detail.jpg",
     "hit": true,
     "image_original": "images/Palmiro_Rossi_MINAR-EKS_03_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_03_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_03_DROP6_detail.jpg",
+    "swatch_hex": "#33303b"
   },
   {
     "id": "PR-4052",
@@ -1804,7 +1872,8 @@
     "image2": "images/optimized/Palmiro_Rossi_MINAR-EKS_04_DROP6_detail.jpg",
     "hit": true,
     "image_original": "images/Palmiro_Rossi_MINAR-EKS_04_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_04_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_04_DROP6_detail.jpg",
+    "swatch_hex": "#353d54"
   },
   {
     "id": "PR-4053",
@@ -1828,7 +1897,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "hit": true
+    "hit": true,
+    "swatch_hex": "#484c4d"
   },
   {
     "id": "PR-4054",
@@ -1855,7 +1925,8 @@
     "image2": "images/optimized/Palmiro_Rossi_MINAR-EKS_07_DROP6_detail.jpg",
     "hit": true,
     "image_original": "images/Palmiro_Rossi_MINAR-EKS_07_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_07_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_07_DROP6_detail.jpg",
+    "swatch_hex": "#3a2f33"
   },
   {
     "id": "PR-4063",
@@ -1878,7 +1949,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#8b98c4"
   },
   {
     "id": "PR-4064",
@@ -1901,7 +1973,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#a2a3ac"
   },
   {
     "id": "PR-4065",
@@ -1924,7 +1997,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#cac1bc"
   },
   {
     "id": "PR-4066",
@@ -1947,7 +2021,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#9ea3b5"
   },
   {
     "id": "PR-4068",
@@ -1970,7 +2045,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#222022"
   },
   {
     "id": "PR-4069",
@@ -2016,7 +2092,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#273248"
   },
   {
     "id": "PR-4073",
@@ -2039,7 +2116,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#998b82"
   },
   {
     "id": "PR-4095",
@@ -2062,7 +2140,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#45464d"
   },
   {
     "id": "PR-4094",
@@ -2085,7 +2164,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#4a4141"
   },
   {
     "id": "PR-4112",
@@ -2108,7 +2188,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#6a564b"
   },
   {
     "id": "PR-4083",
@@ -2131,7 +2212,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#4a4f5a"
   },
   {
     "id": "PR-4087",
@@ -2154,7 +2236,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#413736"
   },
   {
     "id": "PR-4084",
@@ -2177,7 +2260,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#323543"
   },
   {
     "id": "PR-4088",
@@ -2200,7 +2284,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#52545c"
   },
   {
     "id": "PR-4089",
@@ -2223,7 +2308,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#4d4f5a"
   },
   {
     "id": "PR-4090",
@@ -2246,7 +2332,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#545456"
   },
   {
     "id": "PR-4091",
@@ -2269,7 +2356,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#7f5b42"
   },
   {
     "id": "PR-4092",
@@ -2292,7 +2380,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#4b403f"
   },
   {
     "id": "PR-4093",
@@ -2315,7 +2404,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#2c2d32"
   },
   {
     "id": "PR-4096",
@@ -2338,7 +2428,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#878ca3"
   },
   {
     "id": "PR-4097",
@@ -2361,7 +2452,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#a1b0c9"
   },
   {
     "id": "PR-4098",
@@ -2384,7 +2476,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#a0a0aa"
   },
   {
     "id": "PR-4099",
@@ -2407,7 +2500,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#bfb5b0"
   },
   {
     "id": "PR-4100",
@@ -2456,7 +2550,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#868883"
   },
   {
     "id": "PR-4102",
@@ -2482,7 +2577,8 @@
     "ros_en": "DROP 6",
     "image_original": "images/photo_29@27-10-2026_11-55-20.jpg",
     "image2": "images/optimized/photo_30@27-10-2026_11-55-20.jpg",
-    "image2_original": "images/photo_30@27-10-2026_11-55-20.jpg"
+    "image2_original": "images/photo_30@27-10-2026_11-55-20.jpg",
+    "swatch_hex": "#242836"
   },
   {
     "id": "PR-4103",
@@ -2508,7 +2604,8 @@
     "ros_en": "DROP 6",
     "image_original": "images/photo_27@27-10-2026_11-55-20.jpg",
     "image2": "images/optimized/photo_28@27-10-2026_11-55-20.jpg",
-    "image2_original": "images/photo_28@27-10-2026_11-55-20.jpg"
+    "image2_original": "images/photo_28@27-10-2026_11-55-20.jpg",
+    "swatch_hex": "#56453e"
   },
   {
     "id": "PR-4104",
@@ -2534,7 +2631,8 @@
     "ros_en": "DROP 6",
     "image_original": "images/photo_35@27-10-2026_11-55-45.jpg",
     "image2": "images/optimized/photo_36@27-10-2026_11-55-45.jpg",
-    "image2_original": "images/photo_36@27-10-2026_11-55-45.jpg"
+    "image2_original": "images/photo_36@27-10-2026_11-55-45.jpg",
+    "swatch_hex": "#8e7d76"
   },
   {
     "id": "PR-4105",
@@ -2557,7 +2655,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#a49a87"
   },
   {
     "id": "PR-4106",
@@ -2580,7 +2679,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#282828"
   },
   {
     "id": "PR-4109",
@@ -2603,7 +2703,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#444c58"
   },
   {
     "id": "PR-4110",
@@ -2626,7 +2727,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#888b98"
   },
   {
     "id": "PR-4113",
@@ -2649,7 +2751,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#79829a"
   },
   {
     "id": "PR-4114",
@@ -2673,7 +2776,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "image_original": "images/Palmiro_Rossi_COTTON_533_DROP6.jpg"
+    "image_original": "images/Palmiro_Rossi_COTTON_533_DROP6.jpg",
+    "swatch_hex": "#808088"
   },
   {
     "id": "PR-4115",
@@ -2697,7 +2801,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "image_original": "images/Palmiro_Rossi_COTTON_545_DROP6.jpg"
+    "image_original": "images/Palmiro_Rossi_COTTON_545_DROP6.jpg",
+    "swatch_hex": "#879cc7"
   },
   {
     "id": "PR-4116",
@@ -2721,7 +2826,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "image_original": "images/Palmiro_Rossi_COTTON_911_DROP6.jpg"
+    "image_original": "images/Palmiro_Rossi_COTTON_911_DROP6.jpg",
+    "swatch_hex": "#9c9192"
   },
   {
     "id": "PR-4117",
@@ -2744,7 +2850,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#d5aa7d"
   },
   {
     "id": "PR-4118",
@@ -2768,7 +2875,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "image_original": "images/Palmiro_Rossi_COTTON_917_DROP6.jpg"
+    "image_original": "images/Palmiro_Rossi_COTTON_917_DROP6.jpg",
+    "swatch_hex": "#927964"
   },
   {
     "id": "PR-4119",
@@ -2792,7 +2900,8 @@
     "lined": true,
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
-    "image_original": "images/Palmiro_Rossi_COTTON_926_DROP6.jpg"
+    "image_original": "images/Palmiro_Rossi_COTTON_926_DROP6.jpg",
+    "swatch_hex": "#b2a99b"
   },
   {
     "id": "PR-4120",
@@ -2838,7 +2947,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#2e3248"
   },
   {
     "id": "PR-4122",
@@ -2861,7 +2971,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#2c344c"
   },
   {
     "id": "PR-4123",
@@ -2884,7 +2995,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#865c44"
   },
   {
     "id": "PR-4124",
@@ -2907,7 +3019,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 4",
-    "ros_en": "DROP 4"
+    "ros_en": "DROP 4",
+    "swatch_hex": "#56565c"
   },
   {
     "id": "PR-4125",
@@ -2930,7 +3043,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#46494f"
   },
   {
     "id": "PR-4126",
@@ -2953,7 +3067,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#282734"
   },
   {
     "id": "PR-4127",
@@ -2976,7 +3091,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#3a2624"
   },
   {
     "id": "PR-4086",
@@ -2999,7 +3115,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#5f473a"
   },
   {
     "id": "PR-4085",
@@ -3022,7 +3139,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": true,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#3b3a46"
   },
   {
     "id": "PR-4081",
@@ -3045,7 +3163,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#b2a4a0"
   },
   {
     "id": "PR-4111",
@@ -3068,7 +3187,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#6c554c"
   },
   {
     "id": "PR-4078",
@@ -3091,7 +3211,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#e3e3e5"
   },
   {
     "id": "PR-4079",
@@ -3114,7 +3235,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#262a3f"
   },
   {
     "id": "PR-4082",
@@ -3137,7 +3259,8 @@
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
     "lined": false,
     "ros_ru": "DROP 6",
-    "ros_en": "DROP 6"
+    "ros_en": "DROP 6",
+    "swatch_hex": "#3e2e2a"
   },
   {
     "id": "PR-4080",
@@ -3182,7 +3305,8 @@
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
-    "image_original": "images/PR-4200.jpg"
+    "image_original": "images/PR-4200.jpg",
+    "swatch_hex": "#281f27"
   },
   {
     "id": "PR-4201",
@@ -3204,7 +3328,8 @@
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
-    "image_original": "images/PR-4201.jpg"
+    "image_original": "images/PR-4201.jpg",
+    "swatch_hex": "#282230"
   },
   {
     "id": "PR-4202",
@@ -3226,7 +3351,8 @@
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
     "sizes": "НОРМА 50–58 · БАТАЛ 58–66",
-    "image_original": "images/PR-4202.jpg"
+    "image_original": "images/PR-4202.jpg",
+    "swatch_hex": "#322224"
   },
   {
     "id": "PR-4300",
@@ -3313,7 +3439,8 @@
     "isnew": true,
     "new_since": "2026-10-14",
     "image_original": "images/Palmiro_Rossi_MILANO-SONILI_HAKI_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_MILANO-SONILI_HAKI_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_MILANO-SONILI_HAKI_DROP6_detail.jpg",
+    "swatch_hex": "#3b372c"
   },
   {
     "id": "PR-4303",
@@ -3400,7 +3527,8 @@
     "isnew": true,
     "new_since": "2026-10-14",
     "image_original": "images/Palmiro_Rossi_MILANO-SONILI_CAMEL_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_MILANO-SONILI_CAMEL_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_MILANO-SONILI_CAMEL_DROP6_detail.jpg",
+    "swatch_hex": "#523429"
   },
   {
     "id": "PR-4310",
@@ -3427,7 +3555,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/Palmiro_Rossi_VIKING_SIYAH_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_VIKING_SIYAH_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_VIKING_SIYAH_DROP6_detail.jpg",
+    "swatch_hex": "#242424"
   },
   {
     "id": "PR-4311",
@@ -3454,7 +3583,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/Palmiro_Rossi_VIKING_K.LACI_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_VIKING_K.LACI_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_VIKING_K.LACI_DROP6_detail.jpg",
+    "swatch_hex": "#1d1c29"
   },
   {
     "id": "PR-4312",
@@ -3481,7 +3611,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/Palmiro_Rossi_VIKING_BEJ_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_VIKING_BEJ_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_VIKING_BEJ_DROP6_detail.jpg",
+    "swatch_hex": "#b8a49e"
   },
   {
     "id": "PR-4313",
@@ -3508,7 +3639,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/Palmiro_Rossi_VIKING_KAHVE_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_VIKING_KAHVE_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_VIKING_KAHVE_DROP6_detail.jpg",
+    "swatch_hex": "#342325"
   },
   {
     "id": "PR-4320",
@@ -3535,7 +3667,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_KAZ-AYAGI_klaci.jpg",
-    "image2_original": "images/vanvion_KAZ-AYAGI_klaci_2.jpg"
+    "image2_original": "images/vanvion_KAZ-AYAGI_klaci_2.jpg",
+    "swatch_hex": "#535b71"
   },
   {
     "id": "PR-4321",
@@ -3562,7 +3695,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_KAZ-AYAGI_siyah.jpg",
-    "image2_original": "images/vanvion_KAZ-AYAGI_siyah_2.jpg"
+    "image2_original": "images/vanvion_KAZ-AYAGI_siyah_2.jpg",
+    "swatch_hex": "#5f6065"
   },
   {
     "id": "PR-4322",
@@ -3589,7 +3723,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_KAZ-AYAGI_kahve.jpg",
-    "image2_original": "images/vanvion_KAZ-AYAGI_kahve_2.jpg"
+    "image2_original": "images/vanvion_KAZ-AYAGI_kahve_2.jpg",
+    "swatch_hex": "#6c646c"
   },
   {
     "id": "PR-4323",
@@ -3616,7 +3751,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_KAZ-AYAGI_alaci.jpg",
-    "image2_original": "images/vanvion_KAZ-AYAGI_alaci_2.jpg"
+    "image2_original": "images/vanvion_KAZ-AYAGI_alaci_2.jpg",
+    "swatch_hex": "#5d7293"
   },
   {
     "id": "PR-4330",
@@ -3670,7 +3806,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_SEDEF_bej.jpg",
-    "image2_original": "images/vanvion_SEDEF_bej_2.jpg"
+    "image2_original": "images/vanvion_SEDEF_bej_2.jpg",
+    "swatch_hex": "#848389"
   },
   {
     "id": "PR-4332",
@@ -3697,7 +3834,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_SEDEF_klaci.jpg",
-    "image2_original": "images/vanvion_SEDEF_klaci_2.jpg"
+    "image2_original": "images/vanvion_SEDEF_klaci_2.jpg",
+    "swatch_hex": "#4f536c"
   },
   {
     "id": "PR-4333",
@@ -3724,7 +3862,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_SEDEF_kahve.jpg",
-    "image2_original": "images/vanvion_SEDEF_kahve_2.jpg"
+    "image2_original": "images/vanvion_SEDEF_kahve_2.jpg",
+    "swatch_hex": "#4f4850"
   },
   {
     "id": "PR-4334",
@@ -3751,7 +3890,8 @@
     "ros_ru": "DROP 6",
     "ros_en": "DROP 6",
     "image_original": "images/vanvion_SEDEF_siyah.jpg",
-    "image2_original": "images/vanvion_SEDEF_siyah_2.jpg"
+    "image2_original": "images/vanvion_SEDEF_siyah_2.jpg",
+    "swatch_hex": "#54545c"
   },
   {
     "id": "PR-4400",
@@ -3779,7 +3919,8 @@
     "isnew": true,
     "new_since": "2026-10-06",
     "image_original": "images/Palmiro_Rossi_SALINA-EKS_01_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_SALINA-EKS_01_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_SALINA-EKS_01_DROP6_detail.jpg",
+    "swatch_hex": "#323c50"
   },
   {
     "id": "PR-4401",
@@ -3835,7 +3976,8 @@
     "isnew": true,
     "new_since": "2026-10-06",
     "image_original": "images/Palmiro_Rossi_SALINA-EKS_03_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_SALINA-EKS_03_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_SALINA-EKS_03_DROP6_detail.jpg",
+    "swatch_hex": "#3c3640"
   },
   {
     "id": "PR-4403",
@@ -3863,7 +4005,8 @@
     "isnew": true,
     "new_since": "2026-10-06",
     "image_original": "images/Palmiro_Rossi_SALINA-EKS_05_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_SALINA-EKS_05_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_SALINA-EKS_05_DROP6_detail.jpg",
+    "swatch_hex": "#352f34"
   },
   {
     "id": "PR-4410",
@@ -3917,7 +4060,8 @@
     "lined": true,
     "hit": true,
     "image_original": "images/Palmiro_Rossi_MINAR-EKS_06_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_06_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_MINAR-EKS_06_DROP6_detail.jpg",
+    "swatch_hex": "#4b515f"
   },
   {
     "id": "PR-4412",
@@ -3945,7 +4089,8 @@
     "isnew": true,
     "new_since": "2026-10-16",
     "image_original": "images/Palmiro_Rossi_LOCATELLI_KAHVE_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_LOCATELLI_KAHVE_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_LOCATELLI_KAHVE_DROP6_detail.jpg",
+    "swatch_hex": "#4b4244"
   },
   {
     "id": "PR-4413",
@@ -3973,7 +4118,8 @@
     "isnew": true,
     "new_since": "2026-10-16",
     "image_original": "images/Palmiro_Rossi_LOCATELLI_SIYAH_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_LOCATELLI_SIYAH_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_LOCATELLI_SIYAH_DROP6_detail.jpg",
+    "swatch_hex": "#3c3c48"
   },
   {
     "id": "PR-4414",
@@ -4001,7 +4147,8 @@
     "isnew": true,
     "new_since": "2026-10-16",
     "image_original": "images/Palmiro_Rossi_LOCATELLI_GRI_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_LOCATELLI_GRI_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_LOCATELLI_GRI_DROP6_detail.jpg",
+    "swatch_hex": "#a3a3ab"
   },
   {
     "id": "PR-4415",
@@ -4029,7 +4176,8 @@
     "isnew": true,
     "new_since": "2026-10-16",
     "image_original": "images/Palmiro_Rossi_LOCATELLI_K.LACI_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_LOCATELLI_K.LACI_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_LOCATELLI_K.LACI_DROP6_detail.jpg",
+    "swatch_hex": "#3e3e4e"
   },
   {
     "id": "PR-4416",
@@ -4057,7 +4205,8 @@
     "isnew": true,
     "new_since": "2026-10-16",
     "image_original": "images/Palmiro_Rossi_LOCATELLI_VIZON_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_LOCATELLI_VIZON_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_LOCATELLI_VIZON_DROP6_detail.jpg",
+    "swatch_hex": "#928c90"
   },
   {
     "id": "PR-4417",
@@ -4085,7 +4234,8 @@
     "isnew": true,
     "new_since": "2026-10-20",
     "image_original": "images/Palmiro_Rossi_KADIFE_S.KAHVE_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_KADIFE_S.KAHVE_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_KADIFE_S.KAHVE_DROP6_detail.jpg",
+    "swatch_hex": "#5b3e38"
   },
   {
     "id": "PR-4418",
@@ -4141,7 +4291,8 @@
     "isnew": true,
     "new_since": "2026-10-20",
     "image_original": "images/Palmiro_Rossi_KADIFE_KAHVE_DROP6.jpg",
-    "image2_original": "images/Palmiro_Rossi_KADIFE_KAHVE_DROP6_detail.jpg"
+    "image2_original": "images/Palmiro_Rossi_KADIFE_KAHVE_DROP6_detail.jpg",
+    "swatch_hex": "#342a2b"
   },
   {
     "id": "PR-4420",
@@ -4253,7 +4404,8 @@
     "isnew": true,
     "new_since": "2026-10-27",
     "image_original": "images/photo_11@27-10-2026_11-03-12.jpg",
-    "image2_original": "images/photo_12@27-10-2026_11-03-12.jpg"
+    "image2_original": "images/photo_12@27-10-2026_11-03-12.jpg",
+    "swatch_hex": "#2b2222"
   },
   {
     "id": "PR-4424",
@@ -4281,7 +4433,8 @@
     "isnew": true,
     "new_since": "2026-10-27",
     "image_original": "images/photo_5@27-10-2026_10-57-57.jpg",
-    "image2_original": "images/photo_6@27-10-2026_10-57-57.jpg"
+    "image2_original": "images/photo_6@27-10-2026_10-57-57.jpg",
+    "swatch_hex": "#3b4461"
   },
   {
     "id": "PR-4425",
@@ -4309,7 +4462,8 @@
     "isnew": true,
     "new_since": "2026-10-27",
     "image_original": "images/photo_3@27-10-2026_10-57-56.jpg",
-    "image2_original": "images/photo_4@27-10-2026_10-57-57.jpg"
+    "image2_original": "images/photo_4@27-10-2026_10-57-57.jpg",
+    "swatch_hex": "#392623"
   },
   {
     "id": "PR-4426",
@@ -4337,7 +4491,8 @@
     "isnew": true,
     "new_since": "2026-10-27",
     "image_original": "images/photo_1@27-10-2026_10-57-56.jpg",
-    "image2_original": "images/photo_2@27-10-2026_10-57-56.jpg"
+    "image2_original": "images/photo_2@27-10-2026_10-57-56.jpg",
+    "swatch_hex": "#97867e"
   },
   {
     "id": "PR-4427",
@@ -4365,7 +4520,8 @@
     "isnew": true,
     "new_since": "2026-10-27",
     "image_original": "images/photo_7@27-10-2026_11-03-12.jpg",
-    "image2_original": "images/photo_8@27-10-2026_11-03-12.jpg"
+    "image2_original": "images/photo_8@27-10-2026_11-03-12.jpg",
+    "swatch_hex": "#e4d7d0"
   },
   {
     "id": "3041/8",
@@ -4391,7 +4547,8 @@
     "isnew": false,
     "new_since": "2026-11-18",
     "social_image": "images/social/m97-brown.jpg",
-    "image_original": "images/d58986fe82d340f59a892f2d214b32ae_img_4K.jpg"
+    "image_original": "images/d58986fe82d340f59a892f2d214b32ae_img_4K.jpg",
+    "swatch_hex": "#3e2226"
   },
   {
     "id": "3041/6",
@@ -4417,7 +4574,8 @@
     "isnew": false,
     "new_since": "2026-11-18",
     "social_image": "images/social/m97-navy.jpg",
-    "image_original": "images/5a620ed260424f93af48d2c116dc4c7f_img_4K.jpg"
+    "image_original": "images/5a620ed260424f93af48d2c116dc4c7f_img_4K.jpg",
+    "swatch_hex": "#0e0e1f"
   },
   {
     "id": "3041/5",
@@ -4443,7 +4601,8 @@
     "isnew": false,
     "new_since": "2026-11-18",
     "social_image": "images/social/m97-green.jpg",
-    "image_original": "images/8693a1cc92c7438b9421df01293cf719_img_4K.jpg"
+    "image_original": "images/8693a1cc92c7438b9421df01293cf719_img_4K.jpg",
+    "swatch_hex": "#282b29"
   },
   {
     "id": "3041/2",
@@ -4563,7 +4722,8 @@
     "display_title_en": "Barrel-leg trousers",
     "display_subtitle_ru": "3060 подкова",
     "display_subtitle_en": "3060 podkova",
-    "sizes": "48, 50, 52"
+    "sizes": "48, 50, 52",
+    "swatch_hex": "#403c43"
   },
   {
     "id": "PODKOVA-2097",
@@ -4578,7 +4738,8 @@
     "display_title_en": "Barrel-leg trousers",
     "display_subtitle_ru": "2097 подкова",
     "display_subtitle_en": "2097 podkova",
-    "sizes": "48, 50, 52"
+    "sizes": "48, 50, 52",
+    "swatch_hex": "#5c3434"
   },
   {
     "id": "JOLLY-05",
@@ -4589,7 +4750,7 @@
     "name_en": "JACKET JOLLY 05",
     "color_code": "05",
     "colors": "alaci",
-    "swatch_hex": "#4d6080",
+    "swatch_hex": "#2b3245",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4615,7 +4776,7 @@
     "name_en": "JACKET B.SIRTI KAHVE",
     "color_code": "KAHVE",
     "colors": "kahve",
-    "swatch_hex": "#51463e",
+    "swatch_hex": "#352a29",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4641,7 +4802,7 @@
     "name_en": "JACKET B.SIRTI 09",
     "color_code": "09",
     "colors": "lightgrey",
-    "swatch_hex": "#d9d9d7",
+    "swatch_hex": "#c8c6c8",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4667,7 +4828,7 @@
     "name_en": "JACKET SÜSLÜ JAKAR SIYAH",
     "color_code": "SIYAH",
     "colors": "siyah",
-    "swatch_hex": "#676967",
+    "swatch_hex": "#7c7c80",
     "comp_ru": "УТОЧНЯЕТСЯ",
     "comp_en": "TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4725,7 +4886,7 @@
     "name_en": "JACKET SÜSLÜ JAKAR KAHVE",
     "color_code": "KAHVE",
     "colors": "kahve",
-    "swatch_hex": "#82786e",
+    "swatch_hex": "#82787c",
     "comp_ru": "УТОЧНЯЕТСЯ",
     "comp_en": "TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4754,7 +4915,7 @@
     "name_en": "JACKET SÜSLÜ JAKAR A.LACI",
     "color_code": "A.LACI",
     "colors": "alaci",
-    "swatch_hex": "#7a96b0",
+    "swatch_hex": "#7281a2",
     "comp_ru": "УТОЧНЯЕТСЯ",
     "comp_en": "TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4783,7 +4944,7 @@
     "name_en": "JACKET LUCA 536",
     "color_code": "536",
     "colors": "beige",
-    "swatch_hex": "#ae8a71",
+    "swatch_hex": "#906e62",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4809,7 +4970,7 @@
     "name_en": "JACKET LUCA KAHVE",
     "color_code": "KAHVE",
     "colors": "kahve",
-    "swatch_hex": "#59433d",
+    "swatch_hex": "#493539",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4835,7 +4996,7 @@
     "name_en": "JACKET LUCA 864",
     "color_code": "864",
     "colors": "laci",
-    "swatch_hex": "#4b607d",
+    "swatch_hex": "#424762",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4887,7 +5048,7 @@
     "name_en": "JACKET LUCA 150",
     "color_code": "150",
     "colors": "burgundy",
-    "swatch_hex": "#6a3447",
+    "swatch_hex": "#552c38",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4939,7 +5100,7 @@
     "name_en": "JACKET LUCA 509",
     "color_code": "509",
     "colors": "ekru",
-    "swatch_hex": "#d4c6ae",
+    "swatch_hex": "#d4c9c3",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4965,7 +5126,7 @@
     "name_en": "JACKET LUCA 539",
     "color_code": "539",
     "colors": "haki",
-    "swatch_hex": "#7b8378",
+    "swatch_hex": "#6c6e66",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -4991,7 +5152,7 @@
     "name_en": "JACKET LUCA 534",
     "color_code": "534",
     "colors": "camel",
-    "swatch_hex": "#b6813e",
+    "swatch_hex": "#ae6e3f",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -5017,7 +5178,7 @@
     "name_en": "JACKET LUCA 911",
     "color_code": "911",
     "colors": "laci",
-    "swatch_hex": "#5077a5",
+    "swatch_hex": "#404e7c",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -5069,7 +5230,7 @@
     "name_en": "JACKET BRITANYA KAHVE",
     "color_code": "KAHVE",
     "colors": "kahve",
-    "swatch_hex": "#51483f",
+    "swatch_hex": "#3e3236",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -5095,7 +5256,7 @@
     "name_en": "JACKET BRITANYA 246",
     "color_code": "246",
     "colors": "klaci",
-    "swatch_hex": "#283b55",
+    "swatch_hex": "#32364a",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -5121,7 +5282,7 @@
     "name_en": "JACKET BRITANYA 270",
     "color_code": "270",
     "colors": "alaci",
-    "swatch_hex": "#879bb3",
+    "swatch_hex": "#6a708e",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -5173,7 +5334,7 @@
     "name_en": "JACKET BRITANYA 234",
     "color_code": "234",
     "colors": "slate",
-    "swatch_hex": "#6e8499",
+    "swatch_hex": "#5d6172",
     "comp_ru": "СОСТАВ УТОЧНЯЕТСЯ",
     "comp_en": "COMPOSITION TO BE CONFIRMED",
     "sil_ru": "ОБЫЧНЫЙ",
@@ -5212,7 +5373,8 @@
     "display_subtitle_ru": "ADA · COLOR GRI",
     "display_subtitle_en": "ADA · COLOR GRI",
     "article": "ADA GRI",
-    "model_group": "ada-lapel"
+    "model_group": "ada-lapel",
+    "swatch_hex": "#7e7c80"
   },
   {
     "id": "ADA-DROP6-LAPEL-VIZON",
@@ -5236,7 +5398,8 @@
     "display_subtitle_ru": "ADA · COLOR VIZON",
     "display_subtitle_en": "ADA · COLOR VIZON",
     "article": "ADA VIZON",
-    "model_group": "ada-lapel"
+    "model_group": "ada-lapel",
+    "swatch_hex": "#7e6c5e"
   },
   {
     "id": "ADA-DROP6-LAPEL-CAMEL",
@@ -5260,7 +5423,8 @@
     "display_subtitle_ru": "ADA · COLOR CAMEL",
     "display_subtitle_en": "ADA · COLOR CAMEL",
     "article": "ADA CAMEL",
-    "model_group": "ada-lapel"
+    "model_group": "ada-lapel",
+    "swatch_hex": "#7f593d"
   },
   {
     "id": "ADA-DROP6-LAPEL-KAHVE",
@@ -5284,7 +5448,8 @@
     "display_subtitle_ru": "ADA · COLOR KAHVE",
     "display_subtitle_en": "ADA · COLOR KAHVE",
     "article": "ADA KAHVE",
-    "model_group": "ada-lapel"
+    "model_group": "ada-lapel",
+    "swatch_hex": "#2e1f1f"
   },
   {
     "id": "ADA-DROP6-LAPEL-SIYAH",
@@ -5308,7 +5473,8 @@
     "display_subtitle_ru": "ADA · COLOR SIYAH",
     "display_subtitle_en": "ADA · COLOR SIYAH",
     "article": "ADA SIYAH",
-    "model_group": "ada-lapel"
+    "model_group": "ada-lapel",
+    "swatch_hex": "#34343a"
   },
   {
     "id": "ADA-DROP6-LAPEL-BORDO",
@@ -5402,7 +5568,8 @@
     "display_subtitle_ru": "MAX · COLOR SIYAH",
     "display_subtitle_en": "MAX · COLOR SIYAH",
     "image": "images/IMG_6017.jpeg",
-    "image2": "images/IMG_6018.jpeg"
+    "image2": "images/IMG_6018.jpeg",
+    "swatch_hex": "#3a3842"
   },
   {
     "id": "MAX-YESIL",
@@ -5425,7 +5592,8 @@
     "display_subtitle_en": "MAX · COLOR YEŞİL",
     "image": "images/IMG_6019.jpeg",
     "image2": "images/IMG_6020.jpeg",
-    "catalog_cover": true
+    "catalog_cover": true,
+    "swatch_hex": "#2e4447"
   },
   {
     "id": "MAX-K-LACI",
@@ -5447,7 +5615,8 @@
     "display_subtitle_ru": "MAX · COLOR K.LACI",
     "display_subtitle_en": "MAX · COLOR K.LACI",
     "image": "images/IMG_6021.jpeg",
-    "image2": "images/IMG_6022.jpeg"
+    "image2": "images/IMG_6022.jpeg",
+    "swatch_hex": "#323850"
   },
   {
     "id": "LOREN-05",
@@ -5470,7 +5639,8 @@
     "display_subtitle_en": "LOREN · COLOR 05",
     "image": "images/IMG_6023.jpeg",
     "image2": "images/IMG_6024.jpeg",
-    "catalog_cover": true
+    "catalog_cover": true,
+    "swatch_hex": "#4e4442"
   },
   {
     "id": "LOREN-03",
@@ -5492,7 +5662,8 @@
     "display_subtitle_ru": "LOREN · COLOR 03",
     "display_subtitle_en": "LOREN · COLOR 03",
     "image": "images/IMG_6025.jpeg",
-    "image2": "images/IMG_6026.jpeg"
+    "image2": "images/IMG_6026.jpeg",
+    "swatch_hex": "#403637"
   },
   {
     "id": "LOREN-02",
@@ -5514,6 +5685,7 @@
     "display_subtitle_ru": "LOREN · COLOR 02",
     "display_subtitle_en": "LOREN · COLOR 02",
     "image": "images/IMG_6027.jpeg",
-    "image2": "images/IMG_6028.jpeg"
+    "image2": "images/IMG_6028.jpeg",
+    "swatch_hex": "#333541"
   }
 ]
