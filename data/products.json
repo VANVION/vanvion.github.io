@@ -5194,8 +5194,8 @@
     "id": "ADA-DROP6-LAPEL-GRI",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ GRI",
-    "name_en": "ADA DROP 6 LAPEL JACKET GRI",
+    "name_ru": "ПИДЖАК ADA DROP 6 GRI",
+    "name_en": "JACKET ADA DROP 6 GRI",
     "color_code": "GRI",
     "colors": "gri",
     "image": "images/IMG_5955.jpeg",
@@ -5209,15 +5209,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · GRI",
-    "display_subtitle_en": "ADA DROP 6 · GRI"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR GRI",
+    "display_subtitle_en": "ADA DROP 6 · COLOR GRI",
+    "article": "ADA DROP 6 GRI"
   },
   {
     "id": "ADA-DROP6-LAPEL-VIZON",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ VIZON",
-    "name_en": "ADA DROP 6 LAPEL JACKET VIZON",
+    "name_ru": "ПИДЖАК ADA DROP 6 VIZON",
+    "name_en": "JACKET ADA DROP 6 VIZON",
     "color_code": "VIZON",
     "colors": "vizon",
     "image": "images/IMG_5956.jpeg",
@@ -5231,15 +5232,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · VIZON",
-    "display_subtitle_en": "ADA DROP 6 · VIZON"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR VIZON",
+    "display_subtitle_en": "ADA DROP 6 · COLOR VIZON",
+    "article": "ADA DROP 6 VIZON"
   },
   {
     "id": "ADA-DROP6-LAPEL-CAMEL",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ CAMEL",
-    "name_en": "ADA DROP 6 LAPEL JACKET CAMEL",
+    "name_ru": "ПИДЖАК ADA DROP 6 CAMEL",
+    "name_en": "JACKET ADA DROP 6 CAMEL",
     "color_code": "CAMEL",
     "colors": "camel",
     "image": "images/IMG_5957.jpeg",
@@ -5253,15 +5255,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · CAMEL",
-    "display_subtitle_en": "ADA DROP 6 · CAMEL"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR CAMEL",
+    "display_subtitle_en": "ADA DROP 6 · COLOR CAMEL",
+    "article": "ADA DROP 6 CAMEL"
   },
   {
     "id": "ADA-DROP6-LAPEL-KAHVE",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ KAHVE",
-    "name_en": "ADA DROP 6 LAPEL JACKET KAHVE",
+    "name_ru": "ПИДЖАК ADA DROP 6 KAHVE",
+    "name_en": "JACKET ADA DROP 6 KAHVE",
     "color_code": "KAHVE",
     "colors": "kahve",
     "image": "images/IMG_5958.jpeg",
@@ -5275,15 +5278,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · KAHVE",
-    "display_subtitle_en": "ADA DROP 6 · KAHVE"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR KAHVE",
+    "display_subtitle_en": "ADA DROP 6 · COLOR KAHVE",
+    "article": "ADA DROP 6 KAHVE"
   },
   {
     "id": "ADA-DROP6-LAPEL-SIYAH",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ SIYAH",
-    "name_en": "ADA DROP 6 LAPEL JACKET SIYAH",
+    "name_ru": "ПИДЖАК ADA DROP 6 SIYAH",
+    "name_en": "JACKET ADA DROP 6 SIYAH",
     "color_code": "SIYAH",
     "colors": "siyah",
     "image": "images/IMG_5959.jpeg",
@@ -5297,15 +5301,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · SIYAH",
-    "display_subtitle_en": "ADA DROP 6 · SIYAH"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR SIYAH",
+    "display_subtitle_en": "ADA DROP 6 · COLOR SIYAH",
+    "article": "ADA DROP 6 SIYAH"
   },
   {
     "id": "ADA-DROP6-LAPEL-BORDO",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ BORDO",
-    "name_en": "ADA DROP 6 LAPEL JACKET BORDO",
+    "name_ru": "ПИДЖАК ADA DROP 6 BORDO",
+    "name_en": "JACKET ADA DROP 6 BORDO",
     "color_code": "BORDO",
     "colors": "burgundy",
     "image": "images/IMG_5960.jpeg",
@@ -5319,15 +5324,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · BORDO",
-    "display_subtitle_en": "ADA DROP 6 · BORDO"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR BORDO",
+    "display_subtitle_en": "ADA DROP 6 · COLOR BORDO",
+    "article": "ADA DROP 6 BORDO"
   },
   {
     "id": "ADA-DROP6-LAPEL-LACI",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ LACI",
-    "name_en": "ADA DROP 6 LAPEL JACKET LACI",
+    "name_ru": "ПИДЖАК ADA DROP 6 LACI",
+    "name_en": "JACKET ADA DROP 6 LACI",
     "color_code": "LACI",
     "colors": "laci",
     "image": "images/IMG_5961.jpeg",
@@ -5341,15 +5347,16 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · LACI",
-    "display_subtitle_en": "ADA DROP 6 · LACI"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR LACI",
+    "display_subtitle_en": "ADA DROP 6 · COLOR LACI",
+    "article": "ADA DROP 6 LACI"
   },
   {
     "id": "ADA-DROP6-LAPEL-K-LACI",
     "cat": "pidzhaki",
     "model": "ADA DROP 6",
-    "name_ru": "ПИДЖАК ADA DROP 6 С ЛАЦКАНАМИ K.LACI",
-    "name_en": "ADA DROP 6 LAPEL JACKET K.LACI",
+    "name_ru": "ПИДЖАК ADA DROP 6 K.LACI",
+    "name_en": "JACKET ADA DROP 6 K.LACI",
     "color_code": "K.LACI",
     "colors": "klaci",
     "image": "images/IMG_5962.jpeg",
@@ -5363,7 +5370,8 @@
     "sil_en": "SLIM FIT",
     "country_ru": "ТУРЦИЯ",
     "country_en": "TURKEY",
-    "display_subtitle_ru": "ADA DROP 6 · K.LACI",
-    "display_subtitle_en": "ADA DROP 6 · K.LACI"
+    "display_subtitle_ru": "ADA DROP 6 · COLOR K.LACI",
+    "display_subtitle_en": "ADA DROP 6 · COLOR K.LACI",
+    "article": "ADA DROP 6 K.LACI"
   }
 ]
