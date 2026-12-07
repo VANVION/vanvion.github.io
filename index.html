@@ -2505,7 +2505,8 @@ function modelCardHTML(group) {
   const variants = modelVariants(group[0]);
   const n = variants.length;
   /* цвет по умолчанию — разный у каждой модели (пёстрый разнобой), но стабильный */
-  const rep = COLOR ? group[0] : variants[hashStr(modelKey(group[0])) % n];
+  const cover = group.find(p => p.catalog_cover === true);
+  const rep = COLOR ? group[0] : (cover || variants[hashStr(modelKey(group[0])) % n]);
   const dots = variants.map(v => {
     const c = colorList(v.colors)[0];
     const hex = swatchHex(v);
